@@ -1,0 +1,22 @@
+FLOOD DETECTION ANALYSIS REPORT
+========================================
+
+Study area: Mumbai, Maharashtra, India
+Satellite: Sentinel-1 RTC
+Scene date: 27 October 2024
+Detection method: VV backscatter threshold
+Threshold: -17 dB
+
+TILE-WISE RESULTS
+----------------------------------------
+flood_tile_0.tif: 0.001900 sq km
+flood_tile_1.tif: 0.034300 sq km
+flood_tile_2.tif: 0.096300 sq km
+flood_tile_3.tif: 0.228900 sq km
+
+TOTAL POTENTIAL WATER AREA: 0.361400 sq km
+TOTAL AREA IN HECTARES: 36.1400
+NUMBER OF TILES: 4
+REPORT GENERATED: 2026-12-26 17:16:43.062417
+
+IMPORTANT: These results represent potential water detections based on a preliminary radar threshold. They are not independently validated flood measurements.
